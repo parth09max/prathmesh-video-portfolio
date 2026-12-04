@@ -1,6 +1,8 @@
 # Prathmesh portfolio
 
-Static portfolio for a freelance video editor and motion designer. There is no build step: `index.html` and `assets/` publish directly from the repository root. The All Work section leads with ADI_02 (showreel), Edit Like MMH and Product Market Fit (short form), and AS_01 (motion graphics), followed by 5 podcast intros and 1 long-form edit. Each card is categorized and filterable by format.
+Static portfolio for Prathmesh, a freelance video editor and motion designer. There is no build step: `index.html` and `assets/` publish directly from the repository root. The site uses a cinematic black-and-red aesthetic with personal portraits. The All Work section leads with ADI_02 (showreel), Edit Like MMH and Product Market Fit (short form), and AS_01 (motion graphics), followed by 5 podcast intros and 1 long-form edit. Each card is categorized and filterable by format.
+
+LinkedIn experience: Freelance Video Editor (Oct 2026–present, remote) and Senior Video Editor at WhyMedia — Podcast Production & Creative Studio (Oct 2025–Oct 2026, full-time, Bengaluru).
 
 ## Live site and automatic deployment
 
@@ -46,4 +48,4 @@ Open `index.html` directly, or run `python3 -m http.server 8000` from this folde
 
 ## Replace placeholders
 
-Update project-card labels, links and descriptions in `index.html`; replace `assets/og-image.svg` to customize the social preview; and replace the “link needed” social labels with your profile URLs. Project videos are embedded responsively with lazy-loaded 16:9 iframes. The email and telephone links are set to the details provided.
+Update project-card labels, links and descriptions in `index.html`; replace `assets/prathmesh-hero.jpeg` to customize the social preview; and replace the Instagram and YouTube / Behance placeholders with your profile URLs. Project videos are embedded responsively with lazy-loaded 16:9 iframes. Optimized JPEG portraits live in `assets/prathmesh-hero.jpeg` and `assets/prathmesh-about.jpeg`. The email, LinkedIn and telephone links are set to the details provided.
