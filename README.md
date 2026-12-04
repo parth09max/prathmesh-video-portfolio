@@ -1,6 +1,6 @@
 # Prathmesh portfolio
 
-Static portfolio for a freelance video editor and motion designer. There is no build step: `index.html` and `assets/` publish directly from the repository root. Project artwork and video URLs are placeholders until project links and thumbnails are supplied.
+Static portfolio for a freelance video editor and motion designer. There is no build step: `index.html` and `assets/` publish directly from the repository root. The portfolio has 7 podcast intro samples, 1 long-form sample, and 2 short-form samples from the linked work document. Motion Graphics and Showreels are marked “Samples coming soon” because no examples for those formats were in the document.
 
 ## Live site and automatic deployment
 
@@ -46,4 +46,4 @@ Open `index.html` directly, or run `python3 -m http.server 8000` from this folde
 
 ## Replace placeholders
 
-Update the project-card labels, links and descriptions in `index.html`; replace `assets/og-image.svg` to customize the social preview; and replace the “link needed” social labels with your profile URLs. The email and telephone links are set to the details provided.
+Update project-card labels, links and descriptions in `index.html`; replace `assets/og-image.svg` to customize the social preview; and replace the “link needed” social labels with your profile URLs. Project videos are embedded responsively with lazy-loaded 16:9 iframes. The email and telephone links are set to the details provided.
