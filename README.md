@@ -48,4 +48,4 @@ Open `index.html` directly, or run `python3 -m http.server 8000` from this folde
 
 ## Replace placeholders
 
-Update project-card labels, links and descriptions in `index.html`; replace `assets/prathmesh-hero.jpeg` to customize the social preview; and replace the Instagram and YouTube / Behance placeholders with your profile URLs. Project videos are embedded responsively with lazy-loaded 16:9 iframes. Optimized JPEG portraits live in `assets/prathmesh-hero.jpeg` and `assets/prathmesh-about.jpeg`. The email, LinkedIn and telephone links are set to the details provided.
+Update project-card labels, links and descriptions in `index.html`; replace `assets/prathmesh-hero.jpeg` to customize the social preview; and replace the Instagram and YouTube / Behance placeholders with your profile URLs. Project videos are embedded responsively with lazy-loaded 16:9 iframes. The hero uses one optimized JPEG portrait at `assets/prathmesh-hero.jpeg`; the About panel uses a red monogram graphic. The email, LinkedIn and telephone links are set to the details provided.
