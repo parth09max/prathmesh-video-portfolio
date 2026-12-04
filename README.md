@@ -1,6 +1,6 @@
 # Prathmesh portfolio
 
-Static portfolio for a freelance video editor and motion designer. There is no build step: `index.html` and `assets/` publish directly from the repository root. The portfolio has 7 podcast intro samples, 1 long-form sample, and 2 short-form samples from the linked work document. Motion Graphics and Showreels are marked “Samples coming soon” because no examples for those formats were in the document.
+Static portfolio for a freelance video editor and motion designer. There is no build step: `index.html` and `assets/` publish directly from the repository root. The All Work section leads with ADI_02 (showreel), Edit Like MMH and Product Market Fit (short form), and AS_01 (motion graphics), followed by 5 podcast intros and 1 long-form edit. Each card is categorized and filterable by format.
 
 ## Live site and automatic deployment
 
