@@ -1,27 +1,44 @@
 # Prathmesh portfolio
 
-Static portfolio for GitHub Pages. There is no build step: `index.html` and `assets/` are ready to publish from the repository root. The source uses placeholder project artwork because no project thumbnails or video URLs were supplied yet.
+Static portfolio for a freelance video editor and motion designer. There is no build step: `index.html` and `assets/` publish directly from the repository root. Project artwork and video URLs are placeholders until project links and thumbnails are supplied.
 
-## Publish with GitHub Pages
+## Live site and automatic deployment
 
-1. On GitHub, create a **public** empty repository named `prathmesh-video-portfolio`. Leave “Add a README” unchecked.
-2. From Terminal, upload this folder:
+The site is deployed through GitHub Pages from the `main` branch root. A push to `main` automatically starts a new deployment.
 
-   ```sh
-   cd "/Users/prathmeshkoli/Documents/Codex/2026-12-04/he/outputs"
-   git init -b main
-   git add .
-   git commit -m "Build Prathmesh portfolio"
-   git remote add origin https://github.com/YOUR_GITHUB_USERNAME/prathmesh-video-portfolio.git
-   git push -u origin main
-   ```
+Repository: <https://github.com/parth09max/prathmesh-video-portfolio>
 
-3. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
-4. GitHub will publish the page at `https://YOUR_GITHUB_USERNAME.github.io/prathmesh-video-portfolio/`. Each push to `main` automatically publishes the changes. Check the repository’s **Actions** tab for deployment status.
+Live site: <https://parth09max.github.io/prathmesh-video-portfolio/>
+
+To publish edits from this local checkout, authenticate GitHub CLI once, then run:
+
+```sh
+gh auth login
+gh auth setup-git
+git branch --set-upstream-to=origin/main main
+```
+
+For each update:
+
+```sh
+git add .
+git commit -m "Update portfolio"
+git push
+```
+
+To get another local copy:
+
+```sh
+git clone https://github.com/parth09max/prathmesh-video-portfolio.git
+cd prathmesh-video-portfolio
+```
 
 ## Custom domain and HTTPS
 
-After buying `prathmeshedits.com` (or another domain), open **Settings → Pages → Custom domain**, enter the domain, and save it before changing DNS. At your registrar, set the apex `@` A records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`. For `www`, add a CNAME pointing to `YOUR_GITHUB_USERNAME.github.io` (without the repository name). DNS propagation can take up to 24 hours. Once GitHub finishes provisioning the certificate, turn on **Enforce HTTPS** under Pages settings.
+1. In the repository, open **Settings → Pages → Custom domain**, enter `prathmeshedits.com`, and save it before changing DNS.
+2. At the domain registrar, set the apex (`@`) A records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`.
+3. To support `www.prathmeshedits.com`, add a CNAME record for `www` pointing to `parth09max.github.io` (without the repository name).
+4. Allow DNS time to propagate. When GitHub finishes provisioning the certificate, enable **Enforce HTTPS** in **Settings → Pages**.
 
 ## Local preview
 
@@ -29,4 +46,4 @@ Open `index.html` directly, or run `python3 -m http.server 8000` from this folde
 
 ## Replace placeholders
 
-Update the project-card labels, links and descriptions in `index.html`; replace `assets/og-image.svg` if you want a custom social preview; and replace the “link needed” social labels with your profile URLs. The email and telephone links are already set to the details provided.
+Update the project-card labels, links and descriptions in `index.html`; replace `assets/og-image.svg` to customize the social preview; and replace the “link needed” social labels with your profile URLs. The email and telephone links are set to the details provided.
