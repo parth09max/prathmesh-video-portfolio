@@ -10,12 +10,12 @@ Repository: <https://github.com/parth09max/prathmesh-video-portfolio>
 
 Live site: <https://parth09max.github.io/prathmesh-video-portfolio/>
 
-To publish edits from this local checkout, authenticate GitHub CLI once, then run:
+To publish edits from this local checkout, install GitHub CLI if needed and authenticate it once:
 
 ```sh
+brew install gh
 gh auth login
 gh auth setup-git
-git branch --set-upstream-to=origin/main main
 ```
 
 For each update:
